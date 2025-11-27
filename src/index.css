@@ -1,0 +1,28 @@
+.container{
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  transition: all 1.0s;
+  flex-direction: column;
+}
+.other{
+  display: flex;
+  gap: 1rem;
+}
+.plus{
+  width: 4rem;
+  height: 2rem;
+  border-radius: 0.4rem;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+.change{
+  width: 4rem;
+  height: 2rem;
+  border-radius: 0.4rem;
+  background: linear-gradient(to right,blue, red);
+   box-shadow: 9px 20px 10px rgb(0, 0, 0, 0.5);
+}
+.counter{
+  text-shadow: 3px 3px 5px rgba(14, 12, 12, 0.4);
+}

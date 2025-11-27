@@ -1,0 +1,6 @@
+
+:root {
+  --moradoespecial:rgb(97, 43, 73);
+  --marronraro:rgb(224, 139, 90);
+  --gradiente: linear-gradient(to right, var(--rojo), var(--azul));
+}
